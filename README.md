@@ -52,7 +52,7 @@ cd site && npm ci && npm run serve   # http://localhost:8765
 
 ## Build
 
-Lean `v4.35.0-rc1` and Mathlib `09a9e06` (upstream used v4.34.1 and Mathlib `d13f23b`).
+Lean `v4.35.0-rc1` and Mathlib `v4.35.0-rc1` (`c32e1ec0d1`) (upstream used v4.34.1 and Mathlib `d13f23b`).
 
 ```sh
 lake exe cache get
